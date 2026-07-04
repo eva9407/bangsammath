@@ -24,3 +24,29 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans);
 }
+
+/* Custom Keyframes and Classes for Dice Rolling */
+@keyframes dice-spin-1 {
+  0% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(120deg) scale(1.15); }
+  50% { transform: rotate(240deg) scale(0.9); }
+  75% { transform: rotate(300deg) scale(1.05); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+@keyframes dice-spin-2 {
+  0% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(-120deg) scale(1.15); }
+  50% { transform: rotate(-240deg) scale(0.9); }
+  75% { transform: rotate(-300deg) scale(1.05); }
+  100% { transform: rotate(-360deg) scale(1); }
+}
+
+.animate-dice-1 {
+  animation: dice-spin-1 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.animate-dice-2 {
+  animation: dice-spin-2 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
